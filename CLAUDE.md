@@ -38,3 +38,7 @@ Main teaching niche: "Under the Hood" — how AI actually works inside: `07_scri
 ## Parked ideas
 - **Video pipeline** (Shorts + long-form, scene-plan JSON + reusable engine): design in `07_scripts/PIPELINE_SGMM_video_v001.md`; problems, fixes, approval gates, phone (realme 11 Pro 5G + Open Camera)/Mac setup, CapCut-only editing in `07_scripts/PIPELINE_SGMM_video_v002_analysis.md`.
 - **SGMM Studio app** (research + analytics + scheduling + comments + Video Lab pipeline): full spec, research and build order in `07_scripts/IDEA_SGMM_Studio_app.md`. Read it first when Samrat says "let's build the Studio/app/pipeline".
+
+## NEW DIRECTION (28 Nov 2026) — story channel
+Samrat pivoted to a 2D anime-noir sci-fi anthology ("anything can be traded for a piece of yourself"). For story episodes this OVERRIDES the old Brand Bible look, palette, "one green element" and Pop Explainer rules. Do not delete old SGMM files.
+Bible: `10_story/bible/{world,characters,style_block,story_shapes}.md`. Episodes: `10_story/episodes/E###/`. Script gate first (`anthropic-skills:sgmm-script-doctor`); no pixels before Samrat approves script; no credits spent without approval. One image model + one video model per series; 3 takes per shot; always use character reference images. Kling MCP is connected but had 0 credits (28 Nov).
